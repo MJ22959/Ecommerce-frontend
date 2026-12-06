@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 const INITIAL_PRODUCTS = [
   {
     id: 1,
-    name: "Minimalist Ceramic Pour-Over Set",
+    name: "Organic high quality Coffee beans ",
     category: "Home",
     price: 48,
     rating: 4.8,
@@ -11,7 +11,7 @@ const INITIAL_PRODUCTS = [
     image:
       "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=800&q=80",
     description:
-      "Hand-glazed stoneware dripper and matching carafe for clean daily brews.",
+      "Hand-picked for clean organic and healthy for daily brews.",
   },
   {
     id: 2,
