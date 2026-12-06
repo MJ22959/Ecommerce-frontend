@@ -14,7 +14,7 @@
   --muted: #75818b;
   --blue: #1769aa;
   --blue-dark: #12568d;
-  --orange: #e7834e;
+  --orange: #e74e68;
   --line: #e9edf0;
   --surface: #fff;
   --canvas: #f7f8fa;
@@ -51,7 +51,7 @@ button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid rgb(23 105 170 / 35%);
+  outline: 3px solid rgba(234, 152, 9, 0.35);
   outline-offset: 3px;
 }
 
